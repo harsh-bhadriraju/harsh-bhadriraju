@@ -1,4 +1,4 @@
-![Harsh Avardhan Bhadriraju](assets/banner.svg)
+![Harsha Vardhan Bhadriraju](assets/banner.svg)
 
 I am a BTech Computer Science Engineering student in Rajkot, India, specializing in cybersecurity.
 I learn by building small tools, attacking them with made-up data, and writing down what they miss.
