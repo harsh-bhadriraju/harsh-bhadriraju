@@ -34,9 +34,18 @@ I learn by building small tools, attacking them with made-up data, and writing d
 - Malware analysis and penetration testing
 - SIEM, incident response, digital forensics and cloud security
 
+## Learning roadmap
+
+| Step | Goal |
+|---|---|
+| Now | Explain and extend every project here, and prepare for CompTIA Security+ |
+| Next | Test my detection rules on public datasets and measure false alarms |
+| Later | Incident response, digital forensics and cloud security labs |
+
 ## Labs and research
 
 - [Security concepts](https://github.com/harsh-bhadriraju/security-concepts): designs for a honeypot, a phishing desk and an AI alert assistant
+- Each project has an interview guide that explains its code, limits and known bugs
 - Every detection project includes made-up sample data, tests and a list of known limitations
 
 ## Contact
