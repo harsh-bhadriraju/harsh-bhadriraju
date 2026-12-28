@@ -1,22 +1,48 @@
-# Hi, I'm Harsh Avardhan Bhadriraju
+![Harsh Avardhan Bhadriraju](assets/banner.svg)
 
-BTech student in Rajkot, India, studying cybersecurity.
+I am a BTech Computer Science Engineering student in Rajkot, India, specializing in cybersecurity.
+I learn by building small tools, attacking them with made-up data, and writing down what they miss.
 
-**Looking for a paid internship** in a SOC, security analyst or VAPT role.
+**Goal:** a paid internship as a SOC analyst, junior cybersecurity analyst or security engineer.
 
-**[See my portfolio](https://harsh-bhadriraju.github.io/)**
+[Portfolio](https://harsh-bhadriraju.github.io/) · [Live SOC log analyzer](https://harsh-bhadriraju.github.io/soc-log-analyzer/) · [Live security tools](https://harsh-bhadriraju.github.io/security-mini-tools/)
 
-### Projects
+## Featured projects
 
-| Project | What it does | Try it |
+| Project | Area | What it does |
 |---|---|---|
-| [Slimetech](https://github.com/harsh-bhadriraju/slimetech) | Learns normal network traffic, then flags new connections, port scans and surges | [Live demo](https://harsh-bhadriraju.github.io/slimetech/) |
-| [SOC Log Analyzer](https://github.com/harsh-bhadriraju/soc-log-analyzer) | Finds attacks in Linux login logs, mapped to MITRE ATT&CK | [Live tool](https://harsh-bhadriraju.github.io/soc-log-analyzer/) |
-| [Security Mini Tools](https://github.com/harsh-bhadriraju/security-mini-tools) | Eight tools, including a phishing link checker and a CVSS calculator | [Live tools](https://harsh-bhadriraju.github.io/security-mini-tools/) |
-| [Security Concepts](https://github.com/harsh-bhadriraju/security-concepts) | Designs I have not built yet | [Read](https://github.com/harsh-bhadriraju/security-concepts) |
+| [soc-log-analyzer](https://github.com/harsh-bhadriraju/soc-log-analyzer) | SOC | Finds attacks in Linux login logs, mapped to MITRE ATT&CK. [Try it](https://harsh-bhadriraju.github.io/soc-log-analyzer/) |
+| [network-ids](https://github.com/harsh-bhadriraju/network-ids) | Threat detection | Signature rules and anomaly detection for network captures |
+| [pcap-traffic-analyzer](https://github.com/harsh-bhadriraju/pcap-traffic-analyzer) | Network security | Summarizes captures and flags suspicious patterns |
+| [slimetech](https://github.com/harsh-bhadriraju/slimetech) | Threat detection | Traffic monitor based on slime mold behavior. [Try it](https://harsh-bhadriraju.github.io/slimetech/) |
+| [tcp-port-scanner](https://github.com/harsh-bhadriraju/tcp-port-scanner) | Network security | Service detection and reports for authorized testing |
+| [ddos-detection-simulator](https://github.com/harsh-bhadriraju/ddos-detection-simulator) | Threat detection | Measures what flood detection catches and misses |
+| [security-mini-tools](https://github.com/harsh-bhadriraju/security-mini-tools) | Automation | Eight browser tools, including CVSS and phishing checks. [Try it](https://harsh-bhadriraju.github.io/security-mini-tools/) |
 
-### Currently learning
+## Skills I am building
 
-CompTIA Security+ (preparing), malware analysis, penetration testing with Metasploit, and shell scripting.
+| Area | Details |
+|---|---|
+| Languages | Python, Java, SQL, Bash, JavaScript, HTML, CSS |
+| Security | Threat detection, log analysis, network security, vulnerability assessment |
+| Tools | Metasploit in coursework, MITRE ATT&CK, CVSS 3.1, Git, GitHub Actions |
+| Operating systems | Linux, Windows |
 
-<sub>These are learning projects, developed with AI assistance.</sub>
+## Currently learning
+
+- CompTIA Security+ (preparing, not yet certified)
+- Malware analysis and penetration testing
+- SIEM, incident response, digital forensics and cloud security
+
+## Labs and research
+
+- [Security concepts](https://github.com/harsh-bhadriraju/security-concepts): designs for a honeypot, a phishing desk and an AI alert assistant
+- Every detection project includes made-up sample data, tests and a list of known limitations
+
+## Contact
+
+Reach me through [GitHub](https://github.com/harsh-bhadriraju) or my [portfolio](https://harsh-bhadriraju.github.io/).
+
+I am early in my career and happy to receive honest feedback on any project here.
+
+<sub>All projects are for education and authorized testing. I use AI assistance in development.</sub>
