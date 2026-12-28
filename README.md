@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Harsh Avardhan Bhadriraju
 
-<!--
-**harshadbussinessac-crypto/harshadbussinessac-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BTech student in Rajkot, India, studying cybersecurity.
 
-Here are some ideas to get you started:
+**Looking for a paid cybersecurity internship** (SOC, security analyst or VAPT).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Project
+**[Slimetech](https://github.com/harshadbussinessac-crypto/slimetech)**: a Python prototype that learns normal network traffic, using an idea
+borrowed from slime mold, and flags new connections, port scans and traffic surges.
+
+### Currently learning
+- CompTIA Security+ (preparing)
+- Malware analysis, penetration testing with Metasploit, shell scripting
