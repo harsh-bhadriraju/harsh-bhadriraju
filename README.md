@@ -11,6 +11,7 @@ I learn by building small tools, attacking them with made-up data, and writing d
 
 | Project | Area | What it does |
 |---|---|---|
+| [mini-siem](https://github.com/harsh-bhadriraju/mini-siem) | SOC | Collects logs from four sources, joins alerts into incidents and guides the investigation |
 | [soc-log-analyzer](https://github.com/harsh-bhadriraju/soc-log-analyzer) | SOC | Finds attacks in Linux login logs, mapped to MITRE ATT&CK. [Try it](https://harsh-bhadriraju.github.io/soc-log-analyzer/) |
 | [network-ids](https://github.com/harsh-bhadriraju/network-ids) | Threat detection | Signature rules and anomaly detection for network captures |
 | [pcap-traffic-analyzer](https://github.com/harsh-bhadriraju/pcap-traffic-analyzer) | Network security | Summarizes captures and flags suspicious patterns |
@@ -45,7 +46,6 @@ I learn by building small tools, attacking them with made-up data, and writing d
 ## Labs and research
 
 - [Security concepts](https://github.com/harsh-bhadriraju/security-concepts): designs for a honeypot, a phishing desk and an AI alert assistant
-- Each project has an interview guide that explains its code, limits and known bugs
 - Every detection project includes made-up sample data, tests and a list of known limitations
 
 ## Contact
